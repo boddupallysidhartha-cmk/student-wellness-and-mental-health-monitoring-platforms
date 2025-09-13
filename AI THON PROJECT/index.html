@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Wellness & Mental Health Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Student Wellness & Mental Health Platform</h1>
+    <p>Your daily companion for mental and physical well-being</p>
+  </header>
+
+  <main>
+    <section id="checkin-section" class="card">
+      <h2>Daily Mood & Wellness Check-in</h2>
+      <form id="mood-form">
+        <label for="mood">How are you feeling today?</label>
+        <select id="mood" name="mood" required>
+          <option value="" disabled selected>Select your mood</option>
+          <option value="happy">😊 Happy</option>
+          <option value="sad">😢 Sad</option>
+          <option value="anxious">😰 Anxious</option>
+          <option value="angry">😠 Angry</option>
+          <option value="neutral">😐 Neutral</option>
+          <option value="excited">🤩 Excited</option>
+          <option value="tired">😴 Tired</option>
+        </select>
+
+        <label for="notes">Any thoughts or feelings you'd like to share?</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Write here..."></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+      <div id="checkin-feedback" class="feedback"></div>
+    </section>
+
+    <section id="recommendations-section" class="card">
+      <h2>Personalized Wellness Recommendations</h2>
+      <div id="recommendations">
+        <p>Submit your mood to get personalized tips and coping strategies.</p>
+      </div>
+    </section>
+
+    <section id="dashboard-section" class="card">
+      <h2>Wellness Trends Dashboard</h2>
+      <canvas id="moodChart" aria-label="Mood trends chart" role="img"></canvas>
+    </section>
+
+    <section id="media-section" class="card">
+      <h2>Boost Your Mental & Physical Health</h2>
+      <div class="media-container">
+        <div class="media-item">
+          <h3>Motivational Video</h3>
+          <iframe width="320" height="180" src="https://www.youtube.com/embed/ZXsQAXx_ao0" title="Motivational Video" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <div class="media-item">
+          <h3>Relaxing Music</h3>
+          <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+        <div class="media-item">
+          <h3>Inspirational Image</h3>
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=320&q=80" alt="Sunrise over mountains" />
+        </div>
+      </div>
+    </section>
+
+    <section id="quotes-section" class="card">
+      <h2>Daily Motivational Quote</h2>
+      <blockquote id="quote">Loading...</blockquote>
+      <button id="new-quote-btn">New Quote</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2024 Student Wellness Platform. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
